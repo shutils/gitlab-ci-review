@@ -1,0 +1,21 @@
+{
+  "name": "gitlab-ci-review",
+  "version": "1.0.0",
+  "description": "GitLab MR code reviewer powered by GitHub Copilot SDK",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx --env-file .env src/index.ts",
+    "check-available-models": "tsx --env-file .env src/checkAvailableModels.ts"
+  },
+  "dependencies": {
+    "@github/copilot-sdk": "^0.2.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
